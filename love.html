@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Maryomtyy ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #fff0f5, #fbd5e5, #ffe4ec);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    padding: 25px 15px;
+    color: #87445d;
+}
+
+/* Floating hearts */
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #e88ba9;
+    font-size: 22px;
+    animation: float 8s linear infinite;
+    opacity: 0.6;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+    20% { opacity: 0.7; }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Main card */
+.container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 550px;
+    background: rgba(255,255,255,0.78);
+    padding: 40px 25px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(190, 90, 125, 0.15);
+    border: 1px solid white;
+    animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.top-heart {
+    font-size: 55px;
+    margin-bottom: 15px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+h1 {
+    font-size: 35px;
+    color: #bd557b;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #98677a;
+    margin-bottom: 25px;
+}
+
+.line {
+    width: 65px;
+    height: 3px;
+    background: #e99ab5;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Buttons */
+button {
+    border: none;
+    padding: 13px 24px;
+    border-radius: 30px;
+    background: #d97598;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 7px;
+}
+
+button:hover {
+    background: #b94f78;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #e9b0c4;
+}
+
+/* Envelope */
+.envelope {
+    margin: 25px auto;
+    font-size: 65px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.envelope:hover {
+    transform: scale(1.12) rotate(-5deg);
+}
+
+#letter {
+    display: none;
+    background: #fff4f7;
+    padding: 22px 18px;
+    border-radius: 18px;
+    margin-top: 20px;
+    border: 1px solid #f3c6d5;
+    animation: appear 0.7s ease;
+}
+
+#letter p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #98536d;
+    overflow-wrap: anywhere;
+}
+
+.letter-title {
+    font-size: 23px;
+    color: #c15d83;
+    margin-bottom: 15px;
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #b47a8d;
+}
+
+.hidden {
+    display: none;
+}
+
+@media(max-width: 480px) {
+    .container {
+        padding: 30px 18px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+    }
+
+    #letter p {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top-heart">💗</div>
+
+    <h1>Maryomtyy</h1>
+
+    <p class="subtitle">
+        I made this little website just for you... 🥹
+        <br>
+        Because you deserve something special.
+    </p>
+
+    <div class="line"></div>
+
+    <h2 style="font-size:21px; color:#bd557b;">
+        Are you still mad at me? 🥺
+    </h2>
+
+    <p class="subtitle">
+        I know words aren't always enough,
+        but I wanted to remind you how special you are.
+    </p>
+
+    <button onclick="showLetter()">
+        Open your letter 💌
+    </button>
+
+    <div class="envelope" onclick="showLetter()">
+        💌
+    </div>
+
+    <div id="letter">
+
+        <h2 class="letter-title">
+            To My Maryomtyy ❤️
+        </h2>
+
+        <p>
+        𝓘 𝔀𝓲𝓵𝓵 𝓵𝓸𝓿𝓮 𝔂𝓸𝓾 𝓯𝓸𝓻 𝓽𝓱𝓮 𝓻𝓮𝓼𝓽 𝓸𝓯 𝓶𝔂 𝓵𝓲𝓯𝓮
+        𝓫𝓮𝓬𝓪𝓾𝓼𝓮 𝓘 𝔀𝓲𝓵𝓵 𝓪𝓵𝔀𝓪𝔂𝓼 𝓼𝓮𝓮 𝔂𝓸𝓾
+        𝓪𝓼 𝓽𝓱𝓮 𝓸𝓷𝓵𝔂 𝓸𝓷𝓮,
+        𝓪𝓷𝓭 𝓘 𝓬𝓪𝓷 𝓷𝓮𝓿𝓮𝓻 𝓭𝓸 𝔀𝓲𝓽𝓱𝓸𝓾𝓽 𝔂𝓸𝓾,
+        𝓷𝓸 𝓶𝓪𝓽𝓽𝓮𝓻 𝔀𝓱𝓪𝓽 𝓱𝓪𝓹𝓹𝓮𝓷𝓼.
+        𝓘 𝓵𝓸𝓿𝓮 𝔂𝓸𝓾 𝓪𝓷𝓭 𝓘 𝔀𝓲𝓵𝓵
+        𝓪𝓵𝔀𝓪𝔂𝓼 𝓵𝓸𝓿𝓮 𝔂𝓸𝓾
+        𝓯𝓸𝓻 𝓽𝓱𝓮 𝓻𝓮𝓼𝓽 𝓸𝓯 𝓶𝔂 𝓵𝓲𝓯𝓮. 🥹❣️
+        </p>
+
+        <div class="line"></div>
+
+        <p>
+            I'm sorry if I made you upset.
+            Your feelings matter, and I hope
+            we can make things better. ❤️
+        </p>
+
+        <h2 style="margin-top:20px;color:#c15d83;">
+            With love, always 💗
+        </h2>
+
+    </div>
+
+    <div class="footer">
+        Made with love, especially for Maryomtyy 🌷
+    </div>
+
+</div>
+
+<script>
+
+// Show the letter
+function showLetter() {
+    const letter = document.getElementById("letter");
+
+    letter.style.display = "block";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+// Create floating hearts
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    const hearts = ["❤️", "💕", "💗", "💖", "🌸"];
+
+    heart.innerHTML =
+        hearts[Math.floor(Math.random() * hearts.length)];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.animationDuration =
+        (5 + Math.random() * 5) + "s";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 20) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 10000);
+}
+
+setInterval(createHeart, 500);
+
+</script>
+
+</body>
+</html>
